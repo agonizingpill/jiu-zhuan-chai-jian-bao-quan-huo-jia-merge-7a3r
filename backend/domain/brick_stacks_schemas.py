@@ -6,6 +6,7 @@ class SurveyStack(BaseModel):
     model_config = ConfigDict(extra="forbid")
     code: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=160)]
     origin: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=160)]
+    measure: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=160)]
     length: FiniteFloat
     perforation: FiniteFloat
     wet: FiniteFloat

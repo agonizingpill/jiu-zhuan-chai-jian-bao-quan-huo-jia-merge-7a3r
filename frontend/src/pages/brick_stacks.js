@@ -5,7 +5,7 @@
   "title": "返潮复测与孔形",
   "module": "砖垛孔形实测",
   "caption": "砖垛孔形实测",
-  "detail": "砖垛按原拆建地点编号，现场可复测湿度但不能改已合并的相关记录。",
+  "detail": "登记砖垛时记尺号：原始读数单独留档，入账砖长按该尺当前校正关系换算；停用尺不能登记新读数。",
   "path": "/brick_stacks",
   "columns": [
     {
@@ -17,8 +17,20 @@
       "label": "拆建凭单"
     },
     {
+      "name": "measure",
+      "label": "尺号"
+    },
+    {
       "name": "length",
-      "label": "单砖长 mm"
+      "label": "入账砖长 mm"
+    },
+    {
+      "name": "raw_length",
+      "label": "原始读数 mm"
+    },
+    {
+      "name": "calibration_seq",
+      "label": "校正版次"
     },
     {
       "name": "perforation",
@@ -62,8 +74,14 @@
           "initial": "DEMO-K"
         },
         {
+          "name": "measure",
+          "label": "尺号",
+          "kind": "text",
+          "initial": "RULER-1"
+        },
+        {
           "name": "length",
-          "label": "砖长 mm",
+          "label": "原始读数 mm",
           "kind": "float",
           "initial": 194
         },
@@ -86,7 +104,7 @@
           "initial": 32
         }
       ],
-      "help": "登记砖长、孔隙与湿度。",
+      "help": "记尺号并提交原始读数；入账砖长按尺的校正关系自动换算。",
       "roles": [
         "operator",
         "reviewer"

@@ -5,7 +5,7 @@
   "title": "保全货架合垛",
   "module": "合垛货架卡",
   "caption": "合垛货架卡",
-  "detail": "湿度超过入架线时，保留候选但拒绝合垛。两个原垛一起被锁定并更新。",
+  "detail": "湿度超过入架线时，保留候选但拒绝合垛。签架瞬间固化两垛砖长快照，之后尺再校正，货架卡仍可查签架时的砖长。",
   "path": "/rack_merges",
   "columns": [
     {
@@ -23,6 +23,10 @@
     {
       "name": "pieces",
       "label": "合计砖数"
+    },
+    {
+      "name": "signed_lengths",
+      "label": "签架时砖长"
     },
     {
       "name": "operator_note",

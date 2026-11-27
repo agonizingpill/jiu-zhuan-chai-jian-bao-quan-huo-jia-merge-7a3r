@@ -5,7 +5,7 @@
   "title": "孔形读数逐批压缩",
   "module": "货架分簇候选",
   "caption": "货架分簇候选",
-  "detail": "BIRCH 增量学习只使用同用途和未合垛库存。返潮隔离独立由写入规则确认。",
+  "detail": "BIRCH 增量学习只使用同用途和未合垛库存。尺停用或读数未换算到最新校正时禁止试配；偏尺旧读数的候选标记作废，不能签架。",
   "path": "/rack_candidates",
   "columns": [
     {
@@ -27,6 +27,11 @@
     {
       "name": "token",
       "label": "计算号"
+    },
+    {
+      "name": "voided",
+      "label": "已作废",
+      "map": {"true": "作废", "false": "有效"}
     }
   ],
   "layout": "split",
